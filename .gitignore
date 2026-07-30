@@ -1,0 +1,25 @@
+# Docker volumes (HUGE binary data - DO NOT PUSH!)
+pg_data/
+nusantara_postgres_data/
+
+# Secrets folder (if you kept it)
+secrets/
+
+# Python virtual environment
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# CSV raw data (optional, but let's keep the repo lightweight)
+*.csv
+!csv/.gitkeep   # Keeps the folder structure
+
+# OS junk files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
