@@ -1,19 +1,35 @@
-# Nusantara Mart Data Warehouse Project
+# Nusantara Mart: 
+Built a complete data pipeline from Excel to Power BI—demonstrating infrastructure setup, SQL analysis, and interactive dashboarding.
 
-Built a local data warehouse for an e-commerce retail simulation, transforming a static Excel file into a fully connected PostgreSQL database.
+---
 
-## Tech Stack
-- **Database**: PostgreSQL (Docker)
-- **Tools**: Docker Compose, DBeaver, SQL
-- **Data**: 150 orders, 20 products, 30 customers, 20 inventory records
+## 🛢️ Infrastructure
 
-## Key Insights
-- Total Revenue: Rp 47,095,000
-- Average Order Value: Rp 313,967
-- Identified 3 SKUs at critical stockout risk (Running Shoes, Hoodie Jacket, USB-C Charger)
-- Top 5 revenue drivers: Instant Coffee, Mineral Water, Wireless Mouse, Cookies, Running Shoes
+Containerized PostgreSQL with Docker, connected via DBeaver, and data imported from Excel CSVs
+<img src="./images/infrastructure.png" alt="Infrastructure Setup" width="600"/>
 
-## How to Run
+---
 
+## 💻 SQL Analysis
 
-## Next Steps
+Wrote 5 analytical SQL queries 
+<img src="./images/sql_analysis.png" alt="SQL Analysis" width="600"/>
+
+---
+
+## 📊 Power BI Dashboard
+
+Built an interactive dashboard 
+<img src="./images/dashboard.png" alt="Dashboard" width="600"/>
+
+---
+
+## 🛠️ Tech Stack
+
+| Category | Tools |
+| :--- | :--- |
+| **Infrastructure** | Docker, PostgreSQL, DBeaver |
+| **Analytics** | SQL, Power BI |
+| **Data** | Excel (source), CSV |
+
+---
